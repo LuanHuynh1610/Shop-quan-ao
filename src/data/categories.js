@@ -1,0 +1,16 @@
+export const categories = [
+  { name: "Áo khoác", slug: "ao-khoac" },
+  { name: "Áo quần nỉ", slug: "ao-quan-ni" },
+  { name: "Áo polo", slug: "ao-polo" },
+  { name: "Áo thun", slug: "ao-thun" },
+  { name: "Áo blazer", slug: "ao-blazer" },
+  { name: "Áo len", slug: "ao-len" },
+  { name: "Bộ thu đông", slug: "bo-thu-dong" },
+  { name: "Quần kaki", slug: "quan-kaki" },
+  { name: "Quần jeans", slug: "quan-jeans" },
+  { name: "Quần âu", slug: "quan-au" },
+  { name: "Quần gió", slug: "quan-gio" },
+  { name: "Quần short", slug: "quan-short" },
+  { name: "Áo sơ mi", slug: "ao-somi" },
+  { name: "Thắt lưng", slug: "that-lung" },
+];

@@ -1,0 +1,6 @@
+D:\HK251\Vue>cd shop-clothes
+
+chạy project:
+npm run dev
+
+
